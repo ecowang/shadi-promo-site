@@ -504,6 +504,110 @@
     }
     .results-band span { display: block; margin-top: 7px; font-size: 11.5px; line-height: 1.6; color: var(--ink-soft); }
 
+    /* ---------- science ---------- */
+    .science { background: var(--paper-2); }
+    .science .section-head { margin-bottom: clamp(34px, 4vw, 52px); }
+    .science-hero {
+      display: grid; grid-template-columns: 0.92fr 1.08fr;
+      gap: clamp(24px, 4vw, 54px); align-items: center;
+      padding: clamp(24px, 3.5vw, 44px);
+      background: var(--white); border: 1px solid var(--line);
+      box-shadow: 0 18px 46px rgba(20, 37, 28, 0.07);
+    }
+    .science-lead {
+      font-family: var(--serif); font-weight: 500;
+      font-size: clamp(1.08rem, 1.55vw, 1.35rem); line-height: 1.95; color: var(--forest);
+    }
+    .science-keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .science-keywords span {
+      padding: 7px 10px; border: 1px solid var(--line);
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.08em; color: var(--ink-soft);
+    }
+    .science-hero .fine { margin-top: 18px; }
+    .science-diagram { margin: 0; }
+    .science-diagram img { width: 100%; display: block; }
+    .science-diagram figcaption { margin-top: 10px; font-size: 10.5px; line-height: 1.65; color: var(--ink-soft); }
+    .science-steps {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 1px; margin-top: 18px; background: var(--line); border: 1px solid var(--line);
+    }
+    .science-step { background: var(--white); padding: 24px 20px 26px; }
+    .science-step .num { font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.14em; color: var(--moss); }
+    .science-step h3 { margin: 12px 0 9px; font-family: var(--serif); font-weight: 600; font-size: 1.12rem; color: var(--forest); }
+    .science-step p { font-size: 12px; line-height: 1.8; color: var(--ink-soft); }
+    .science-views {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 18px; margin-top: clamp(36px, 5vw, 58px);
+    }
+    .science-view {
+      margin: 0; background: var(--white); border: 1px solid var(--line);
+      box-shadow: 0 12px 28px rgba(20, 37, 28, 0.06);
+    }
+    .science-view img { width: 100%; height: 230px; object-fit: contain; background: var(--white); padding: 10px; }
+    .science-view figcaption { padding: 14px 16px 18px; font-size: 11.5px; line-height: 1.7; color: var(--ink-soft); }
+    .science-view figcaption strong { display: block; margin-bottom: 4px; font-family: var(--serif); font-size: 1rem; font-weight: 600; color: var(--forest); }
+    .science-effects {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      margin-top: 18px; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong);
+    }
+    .science-effect { padding: 18px 22px; border-left: 1px solid var(--line); }
+    .science-effect:first-child { padding-left: 0; border-left: 0; }
+    .science-effect strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 1.05rem; color: var(--forest); }
+    .science-effect span { display: block; margin-top: 7px; font-size: 11.5px; line-height: 1.7; color: var(--ink-soft); }
+    .science-boundary {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1px; margin-top: clamp(34px, 4vw, 52px);
+      background: var(--line); border: 1px solid var(--line);
+    }
+    .science-boundary > div { background: var(--white); padding: 24px 22px; }
+    .science-boundary h3 { margin: 0 0 14px; font-family: var(--serif); font-weight: 600; font-size: 1.08rem; color: var(--forest); }
+    .science-boundary h3 span { display: block; margin-bottom: 5px; font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; font-weight: 400; color: var(--moss); }
+    .science-boundary ul { margin: 0; padding: 0; list-style: none; }
+    .science-boundary li { position: relative; padding: 7px 0 7px 14px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.65; color: var(--ink-soft); }
+    .science-boundary li:first-child { border-top: 0; }
+    .science-boundary li::before { content: "·"; position: absolute; left: 0; color: var(--sand-deep); }
+    .science-boundary .note {
+      grid-column: 1 / -1; padding: 18px 24px;
+      background: var(--forest); color: rgba(246, 241, 230, 0.78);
+      font-size: 12px; line-height: 1.8;
+    }
+    .science-boundary .note strong { color: var(--sand); }
+    .science-qa { margin-top: clamp(34px, 4vw, 52px); border-top: 1px solid var(--line-strong); }
+    .science-q { border-bottom: 1px solid var(--line); }
+    .science-q summary {
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+      padding: 19px 0; cursor: pointer; list-style: none;
+      font-family: var(--serif); font-weight: 600; font-size: 1.04rem; color: var(--forest);
+    }
+    .science-q summary::-webkit-details-marker { display: none; }
+    .science-q summary::after {
+      content: "+"; flex: none; font-family: var(--sans); font-size: 1.2rem; font-weight: 400;
+      color: var(--moss); transition: transform 0.25s var(--ease);
+    }
+    .science-q[open] summary::after { content: "−"; }
+    .science-q p { max-width: 800px; padding: 0 0 20px; font-size: 13px; line-height: 1.9; color: var(--ink-soft); }
+    @media (max-width: 1080px) {
+      .science-hero { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 900px) {
+      .science-steps { grid-template-columns: 1fr 1fr; }
+      .science-views { grid-template-columns: repeat(3, 1fr); }
+      .science-effects { grid-template-columns: 1fr; }
+      .science-effect { padding: 14px 0; border-left: 0; border-top: 1px solid var(--line); }
+      .science-effect:first-child { border-top: 0; }
+      .science-boundary { grid-template-columns: 1fr; }
+      .science-boundary .note { grid-column: auto; }
+    }
+    @media (max-width: 760px) {
+      .science-hero { padding: 22px; }
+      .science-steps { grid-template-columns: 1fr 1fr; }
+      .science-views { grid-template-columns: 1fr; }
+      .science-view:last-child { grid-column: auto; }
+    }
+    @media (max-width: 460px) {
+      .science-steps { grid-template-columns: 1fr; }
+    }
+
     /* ---------- archive ---------- */
     .archive { background: var(--paper); }
     .archive-grid {
@@ -740,6 +844,7 @@
         <a href="#species" data-nav="species">良种</a>
         <a href="#monitoring" data-nav="monitoring">监测</a>
         <a href="#results" data-nav="results">成效</a>
+        <a href="#science" data-nav="science">科普</a>
         <a href="#archive" data-nav="archive">档案</a>
         <a href="#gallery" data-nav="gallery">影像</a>
       </nav>
@@ -1041,10 +1146,132 @@
       </div>
     </section>
 
+    <section class="section science" id="science">
+      <div class="wrap">
+        <div class="section-head split reveal">
+          <div>
+            <p class="kicker">07 / 雷达科普</p>
+            <h2>一张点云图，<br>能读出什么？</h2>
+          </div>
+          <p class="section-note">05 里那张密密麻麻的点云图，不是拍出来的，是一束一束激光量出来的。激光打到树冠、树干和地面，回波变成三维点；点连起来，就是一片林的结构。</p>
+        </div>
+
+        <div class="science-hero">
+          <div class="science-hero-copy reveal">
+            <p class="science-lead">激光雷达不是相机。它主动发出激光，测量每一束光往返的时间，所以不依赖光照，也能穿过冠层缝隙，看到树冠、树干和地面的位置。</p>
+            <div class="science-keywords" aria-label="三个关键词">
+              <span>主动遥感</span><span>多次回波</span><span>三维点云</span>
+            </div>
+            <p class="fine">一束激光，记录一个点；一片林，记录几千万个点。</p>
+          </div>
+          <figure class="science-diagram reveal" style="--delay: 100ms">
+            <img src="assets/lidar-principle.svg" alt="激光雷达原理示意：无人机发射激光，树冠和地面的回波形成三维点云" loading="lazy">
+            <figcaption>激光雷达原理示意：激光打到树冠和地面，回波的时间差变成距离，所有点组成三维点云。</figcaption>
+          </figure>
+        </div>
+
+        <div class="science-steps" aria-label="激光雷达方法四步">
+          <article class="science-step reveal">
+            <span class="num">01 / 发射</span>
+            <h3>把激光打出去</h3>
+            <p>无人机沿航线扫描，背包雷达在林下补扫；激光脉冲打到树冠、树干和地面。</p>
+          </article>
+          <article class="science-step reveal" style="--delay: 60ms">
+            <span class="num">02 / 点云</span>
+            <h3>让回波变成点</h3>
+            <p>去噪、分地面、算高度，得到归一化点云；每个点都有三维坐标。</p>
+          </article>
+          <article class="science-step reveal" style="--delay: 120ms">
+            <span class="num">03 / 单木</span>
+            <h3>把树一棵棵分开</h3>
+            <p>算法找树顶、分树冠，人工复核异常木；输出树高、冠幅、冠面积、冠体积。</p>
+          </article>
+          <article class="science-step reveal" style="--delay: 180ms">
+            <span class="num">04 / 网格</span>
+            <h3>把林子算成一张图</h3>
+            <p>按 15 m 网格统计覆盖度、叶面积指数（LAI）、林隙分数；两期对比，看变化。</p>
+          </article>
+        </div>
+
+        <div class="science-views">
+          <figure class="science-view reveal">
+            <img src="assets/lidar-elevation.jpg" alt="激光雷达点云按高程设色" loading="lazy">
+            <figcaption><strong>点云</strong>按高度设色，树冠起伏一眼可见。</figcaption>
+          </figure>
+          <figure class="science-view reveal" style="--delay: 60ms">
+            <img src="assets/lidar-trees.jpg" alt="激光雷达单木分割，一株一色" loading="lazy">
+            <figcaption><strong>单木</strong>一株一色，算法把相邻树冠分开。</figcaption>
+          </figure>
+          <figure class="science-view reveal" style="--delay: 120ms">
+            <img src="assets/lidar-lai.jpg" alt="15米网格叶面积指数反演图" loading="lazy">
+            <figcaption><strong>冠层</strong>15 m 网格，看覆盖度和叶面积指数的空间差异。</figcaption>
+          </figure>
+        </div>
+
+        <div class="science-effects" aria-label="激光雷达能带来的效果">
+          <div class="science-effect"><strong>看得清</strong><span>223 公顷、4.6 万株，一张图看全场；项目林落到 6 个小班。</span></div>
+          <div class="science-effect"><strong>算得准</strong><span>树高、冠幅、覆盖度、LAI 可重复计算；树高与背包雷达对比，RMSE 约 0.9 m。</span></div>
+          <div class="science-effect"><strong>用得上</strong><span>找过密、稀疏斑块，指导补植、抚育；支撑验收和碳汇本底（后者还需胸径、树种）。</span></div>
+        </div>
+
+        <div class="science-boundary">
+          <div>
+            <h3><span>能测</span>结构</h3>
+            <ul>
+              <li>树高、冠幅、冠面积、冠体积</li>
+              <li>株数、密度、空间分布</li>
+              <li>冠层覆盖度、LAI、林隙分数</li>
+              <li>两期变化、过密/稀疏斑块</li>
+            </ul>
+          </div>
+          <div>
+            <h3><span>不能直接测</span>地面补</h3>
+            <ul>
+              <li>胸径</li>
+              <li>树种、年龄</li>
+              <li>林下植被</li>
+              <li>树级生长量</li>
+            </ul>
+          </div>
+          <div>
+            <h3><span>还要靠</span>地面调查</h3>
+            <ul>
+              <li>背包雷达、每木检尺</li>
+              <li>固定样地</li>
+              <li>作业设计、施工记录</li>
+              <li>两期单木匹配</li>
+            </ul>
+          </div>
+          <p class="note"><strong>一句话：</strong>激光雷达擅长“看结构”，不擅长“认物种、量胸径”；它是地面调查的补充，不是替代。</p>
+        </div>
+
+        <div class="science-qa" aria-label="雷达科普问答">
+          <details class="science-q reveal">
+            <summary>激光雷达为什么能“看穿”林子？</summary>
+            <p>不是真的看穿。激光可以穿过冠层缝隙打到地面，多次回波把树冠、树干、地面的点分开；密林里仍会有遮挡，所以要用背包雷达或地面样地补测。</p>
+          </details>
+          <details class="science-q reveal">
+            <summary>4.6 万株，是怎么数出来的？</summary>
+            <p>先由点云找树顶，再用区域生长把树冠分开，最后人工复核明显异常的木。它不是拍照估算，而是一棵一棵“分”出来的。</p>
+          </details>
+          <details class="science-q reveal">
+            <summary>树高能测准，胸径为什么不能直接测？</summary>
+            <p>机载激光主要打到树冠，树高和冠幅是它的强项；胸径在树干位置，常被枝叶挡住，需要背包雷达近距离扫描或地面每木检尺。</p>
+          </details>
+          <details class="science-q reveal">
+            <summary>两期监测能看出什么？</summary>
+            <p>能看冠层覆盖度、LAI、林隙分数的变化，判断生长季是否稳定、有没有大面积扰动；没有树级匹配，就不能直接算单株生长量。</p>
+          </details>
+        </div>
+
+        <p class="source-note reveal">图为广平林场激光雷达监测成果；223 公顷、4.6 万株为全场监测，项目林为 6 个小班。树高精度为与背包雷达匹配结果；冠幅在密林易合并，需地面复核。</p>
+      </div>
+    </section>
+
     <section class="section archive" id="archive">
       <div class="wrap">
         <div class="section-head reveal">
-          <p class="kicker">07 / 项目档案</p>
+          <p class="kicker">08 / 项目档案</p>
           <h2>一份可核对的项目底账。</h2>
         </div>
         <div class="archive-grid">
@@ -1095,7 +1322,7 @@
       <div class="wrap">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">08 / 影像</p>
+            <p class="kicker">09 / 影像</p>
             <h2>把这片林子，<br>留在影像里。</h2>
           </div>
           <p class="section-note">从育苗、造林、抚育到培训与雷达监测，记录一片沙地人工林怎样长起来。</p>
@@ -1177,7 +1404,7 @@
       var nav = document.getElementById('site-nav');
       var menuToggle = document.getElementById('menu-toggle');
       var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
-      var sections = ['overview', 'forest', 'species', 'monitoring', 'results', 'archive', 'gallery']
+      var sections = ['overview', 'forest', 'species', 'monitoring', 'results', 'science', 'archive', 'gallery']
         .map(function (id) { return document.getElementById(id); })
         .filter(Boolean);
 

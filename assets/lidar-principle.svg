@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+<title id="title">激光雷达原理示意</title>
+<desc id="desc">无人机发射激光，树冠和地面的回波形成三维点云。</desc>
+<style>.ground{stroke:#1f4d34;stroke-width:2;fill:none}.trunk{fill:#1f4d34}.crown{fill:#1f4d34}.beam{stroke:#c9a96a;stroke-width:2;stroke-dasharray:7 8;fill:none}.hit{fill:#c9a96a}.drone{fill:#1f4d34}.label{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:17px;fill:#1f4d34}.label-sm{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:13px;fill:#5e7f4e}.panel{fill:#0f2e1e;opacity:.045}.divider{stroke:#1f4d34;stroke-width:1;stroke-dasharray:3 8;opacity:.22}</style>
+<rect x="0" y="0" width="1000" height="560" fill="none"/>
+<g>
+<path class="ground" d="M35 470 H485"/>
+<path d="M55 470 l-5 9 M61 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M81 470 l-5 9 M87 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M107 470 l-5 9 M113 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M133 470 l-5 9 M139 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M159 470 l-5 9 M165 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M185 470 l-5 9 M191 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M211 470 l-5 9 M217 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M237 470 l-5 9 M243 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M263 470 l-5 9 M269 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M289 470 l-5 9 M295 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M315 470 l-5 9 M321 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M341 470 l-5 9 M347 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M367 470 l-5 9 M373 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M393 470 l-5 9 M399 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M419 470 l-5 9 M425 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M445 470 l-5 9 M451 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<path d="M471 470 l-5 9 M477 470 l3 10" stroke="#5e7f4e" stroke-width="1" opacity=".45"/>
+<ellipse class="crown" cx="265" cy="245" rx="105" ry="118" opacity=".20"/>
+<ellipse class="crown" cx="215" cy="270" rx="72" ry="88" opacity=".16"/>
+<ellipse class="crown" cx="315" cy="270" rx="72" ry="88" opacity=".16"/>
+<path class="trunk" d="M257 470 C257 380 253 325 258 285 L272 285 C276 330 274 385 275 470 Z"/>
+<path d="M263 315 C230 285 210 265 195 245 M267 335 C300 305 325 285 342 262" stroke="#1f4d34" stroke-width="4" fill="none" opacity=".7"/>
+<g transform="translate(82 78)">
+<rect class="drone" x="24" y="18" width="44" height="14" rx="6"/>
+<path class="drone" d="M28 25 H12 M64 25 H80 M46 18 V8 M46 32 V42" stroke="#1f4d34" stroke-width="3"/>
+<circle cx="10" cy="10" r="9" fill="none" stroke="#1f4d34" stroke-width="2.4" opacity=".8"/>
+<circle cx="82" cy="10" r="9" fill="none" stroke="#1f4d34" stroke-width="2.4" opacity=".8"/>
+<circle cx="10" cy="42" r="9" fill="none" stroke="#1f4d34" stroke-width="2.4" opacity=".8"/>
+<circle cx="82" cy="42" r="9" fill="none" stroke="#1f4d34" stroke-width="2.4" opacity=".8"/>
+</g>
+<path class="beam" d="M135 110 L300 225"/>
+<path class="beam" d="M135 110 L355 300"/>
+<path class="beam" d="M135 110 L270 468"/>
+<circle class="hit" cx="300" cy="225" r="4"/>
+<circle cx="300" cy="225" r="8" fill="none" stroke="#c9a96a" stroke-width="1" opacity=".55"/>
+<circle class="hit" cx="355" cy="300" r="4"/>
+<circle cx="355" cy="300" r="8" fill="none" stroke="#c9a96a" stroke-width="1" opacity=".55"/>
+<circle class="hit" cx="270" cy="468" r="4"/>
+<circle cx="270" cy="468" r="8" fill="none" stroke="#c9a96a" stroke-width="1" opacity=".55"/>
+<text class="label" x="72" y="58">激光脉冲</text>
+<text class="label-sm" x="310" y="218">树冠回波</text>
+<text class="label-sm" x="282" y="505">地面回波</text>
+</g>
+<path class="divider" d="M515 90 V500"/>
+<path d="M500 300 H548" stroke="#c9a96a" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M548 300 l-10 -6 v12 z" fill="#c9a96a"/>
+<rect class="panel" x="580" y="55" width="385" height="445" rx="6"/>
+<text class="label" x="650" y="42">三维点云</text>
+<circle cx="757.6" cy="272.4" r="1.6" fill="#d8c79c" opacity="0.45"/>
+<circle cx="759.0" cy="254.0" r="1.6" fill="#5e7f4e" opacity="0.9"/>
+<circle cx="732.3" cy="260.6" r="1.6" fill="#d8c79c" opacity="0.45"/>
+<circle cx="850.1" cy="207.5" r="1.6" fill="#d8c79c" opacity="0.9"/>
+<circle cx="819.8" cy="250.3" r="1.9" fill="#c9a96a" opacity="0.9"/>
+<circle cx="796.2" cy="262.6" r="1.9" fill="#5e7f4e" opacity="0.6"/>
+<circle cx="723.5" cy="287.2" r="1.6" fill="#d8c79c" opacity="0.6"/>
+<circle cx="702.1" cy="236.8" r="2.6" fill="#d8c79c" opacity="0.9"/>
+<circle cx="742.8" cy="273.1" r="1.9" fill="#5e7f4e" opacity="0.75"/>
+<circle cx="682.6" cy="218.9" r="2.2" fill="#d8c79c" opacity="0.45"/>
+<circle cx="822.7" cy="282.8" r="1.9" fill="#1f4d34" opacity="0.9"/>
+<circle cx="854.3" cy="256.8" r="2.2" fill="#c9a96a" opacity="0.75"/>
+<circle cx="711.8" cy="190.5" r="1.6" fill="#c9a96a" opacity="0.9"/>
+<circle cx="766.7" cy="208.7" r="2.2" fill="#d8c79c" opacity="0.9"/>
+<circle cx="761.6" cy="300.5" r="1.6" fill="#1f4d34" opacity="0.75"/>
+<circle cx="791.9" cy="264.2" r="2.2" fill="#93a785" opacity="0.6"/>
+<circle cx="698.3" cy="295.3" r="1.9" fill="#1f4d34" opacity="0.9"/>
+<circle cx="685.5" cy="203.3" r="2.2" fill="#1f4d34" opacity="0.75"/>
+<circle cx="749.7" cy="178.2" r="1.6" fill="#93a785" opacity="0.6"/>
+<circle cx="780.5" cy="285.4" r="1.9" fill="#c9a96a" opacity="0.75"/>
+<circle cx="839.7" cy="236.7" r="2.2" fill="#93a785" opacity="0.45"/>
+<circle cx="685.1" cy="263.3" r="2.6" fill="#1f4d34" opacity="0.9"/>
+<circle cx="720.4" cy="279.4" r="1.9" fill="#5e7f4e" opacity="0.6"/>
+<circle cx="744.1" cy="247.9" r="1.6" fill="#5e7f4e" opacity="0.6"/>
+<circle cx="680.2" cy="211.2" r="1.6" fill="#93a785" opacity="0.9"/>
+<circle cx="804.9" cy="276.5" r="2.2" fill="#1f4d34" opacity="0.45"/>
+<circle cx="827.3" cy="287.4" r="2.6" fill="#1f4d34" opacity="0.75"/>
+<circle cx="802.4" cy="251.9" r="2.2" fill="#1f4d34" opacity="0.6"/>
+<circle cx="729.9" cy="229.8" r="2.2" fill="#93a785" opacity="0.45"/>
+<circle cx="777.8" cy="176.3" r="1.6" fill="#c9a96a" opacity="0.75"/>
+<circle cx="825.0" cy="202.2" r="2.2" fill="#93a785" opacity="0.6"/>
+<circle cx="806.2" cy="142.3" r="1.9" fill="#93a785" opacity="0.9"/>
+<circle cx="764.5" cy="248.1" r="2.2" fill="#1f4d34" opacity="0.75"/>
+<circle cx="802.0" cy="310.0" r="2.2" fill="#c9a96a" opacity="0.45"/>
+<circle cx="783.8" cy="282.0" r="1.9" fill="#1f4d34" opacity="0.45"/>
+<circle cx="694.9" cy="246.4" r="1.6" fill="#5e7f4e" opacity="0.9"/>
+<circle cx="792.5" cy="146.0" r="1.9" fill="#1f4d34" opacity="0.75"/>
+<circle cx="858.2" cy="289.9" r="2.6" fill="#1f4d34" opacity="0.45"/>
+<circle cx="768.5" cy="194.6" r="1.9" fill="#d8c79c" opacity="0.9"/>
+<circle cx="788.3" cy="195.4" r="2.6" fill="#c9a96a" opacity="0.6"/>
+<circle cx="740.5" cy="224.4" r="1.6" fill="#d8c79c" opacity="0.6"/>
+<circle cx="689.6" cy="276.7" r="1.9" fill="#5e7f4e" opacity="0.75"/>
+<circle cx="791.4" cy="310.5" r="2.2" fill="#c9a96a" opacity="0.9"/>
+<circle cx="787.5" cy="211.7" r="2.6" fill="#d8c79c" opacity="0.9"/>
+<circle cx="818.7" cy="152.6" r="1.9" fill="#d8c79c" opacity="0.45"/>
+<circle cx="836.4" cy="167.4" r="1.9" fill="#93a785" opacity="0.6"/>
+<circle cx="691.0" cy="250.0" r="2.2" fill="#d8c79c" opacity="0.9"/>
+<circle cx="782.0" cy="201.2" r="1.9" fill="#93a785" opacity="0.75"/>
+<circle cx="805.2" cy="243.6" r="1.6" fill="#5e7f4e" opacity="0.9"/>
+<circle cx="729.9" cy="328.9" r="1.9" fill="#c9a96a" opacity="0.9"/>
+<circle cx="685.3" cy="230.1" r="1.9" fill="#d8c79c" opacity="0.75"/>
+<circle cx="858.6" cy="190.7" r="2.6" fill="#93a785" opacity="0.9"/>
+<circle cx="823.0" cy="280.3" r="1.9" fill="#1f4d34" opacity="0.45"/>
+<circle cx="787.8" cy="288.1" r="1.9" fill="#c9a96a" opacity="0.6"/>
+<circle cx="774.3" cy="273.8" r="1.6" fill="#1f4d34" opacity="0.9"/>
+<circle cx="817.6" cy="305.3" r="2.6" fill="#d8c79c" opacity="0.9"/>
+<circle cx="751.5" cy="273.4" r="2.2" fill="#5e7f4e" opacity="0.75"/>
+<circle cx="712.4" cy="213.4" r="2.2" fill="#d8c79c" opacity="0.75"/>
+<circle cx="749.7" cy="232.8" r="1.9" fill="#5e7f4e" opacity="0.45"/>
+<circle cx="773.1" cy="256.7" r="2.2" fill="#93a785" opacity="0.9"/>
+<circle cx="823.2" cy="160.0" r="2.6" fill="#93a785" opacity="0.9"/>
+<circle cx="765.8" cy="207.1" r="1.9" fill="#1f4d34" opacity="0.45"/>
+<circle cx="773.5" cy="247.7" r="2.2" fill="#5e7f4e" opacity="0.6"/>
+<circle cx="859.9" cy="274.5" r="2.2" fill="#d8c79c" opacity="0.9"/>
+<circle cx="821.4" cy="212.2" r="1.9" fill="#5e7f4e" opacity="0.6"/>
+<circle cx="771.8" cy="282.7" r="2.2" fill="#d8c79c" opacity="0.6"/>
+<circle cx="757.4" cy="303.6" r="2.2" fill="#5e7f4e" opacity="0.75"/>
+<circle cx="788.2" cy="238.3" r="1.9" fill="#d8c79c" opacity="0.9"/>
+<circle cx="776.8" cy="307.1" r="2.6" fill="#1f4d34" opacity="0.9"/>
+<circle cx="829.5" cy="224.6" r="1.9" fill="#c9a96a" opacity="0.6"/>
+<circle cx="816.6" cy="156.4" r="2.6" fill="#c9a96a" opacity="0.45"/>
+<circle cx="781.2" cy="224.1" r="2.2" fill="#1f4d34" opacity="0.6"/>
+<circle cx="851.7" cy="263.8" r="2.2" fill="#d8c79c" opacity="0.6"/>
+<circle cx="767.5" cy="215.1" r="2.2" fill="#1f4d34" opacity="0.45"/>
+<circle cx="766.8" cy="345.4" r="2.2" fill="#93a785" opacity="0.45"/>
+<circle cx="829.3" cy="222.7" r="1.6" fill="#c9a96a" opacity="0.9"/>
+<circle cx="820.6" cy="263.6" r="1.9" fill="#d8c79c" opacity="0.45"/>
+<circle cx="851.1" cy="283.6" r="1.6" fill="#1f4d34" opacity="0.45"/>
+<circle cx="750.6" cy="309.4" r="1.9" fill="#d8c79c" opacity="0.9"/>
+<circle cx="782.6" cy="146.0" r="2.2" fill="#d8c79c" opacity="0.6"/>
+<circle cx="863.0" cy="262.7" r="2.6" fill="#d8c79c" opacity="0.6"/>
+<circle cx="848.2" cy="185.5" r="1.6" fill="#d8c79c" opacity="0.6"/>
+<circle cx="792.6" cy="246.2" r="1.6" fill="#1f4d34" opacity="0.9"/>
+<circle cx="701.1" cy="204.4" r="1.9" fill="#1f4d34" opacity="0.75"/>
+<circle cx="864.3" cy="237.0" r="1.6" fill="#d8c79c" opacity="0.45"/>
+<circle cx="773.2" cy="159.1" r="2.2" fill="#93a785" opacity="0.6"/>
+<circle cx="784.7" cy="318.8" r="2.6" fill="#5e7f4e" opacity="0.9"/>
+<circle cx="820.3" cy="207.0" r="1.9" fill="#5e7f4e" opacity="0.6"/>
+<circle cx="735.3" cy="311.2" r="1.9" fill="#5e7f4e" opacity="0.9"/>
+<circle cx="823.1" cy="255.8" r="1.9" fill="#1f4d34" opacity="0.75"/>
+<circle cx="761.3" cy="180.9" r="1.6" fill="#d8c79c" opacity="0.6"/>
+<circle cx="763.9" cy="263.4" r="2.2" fill="#1f4d34" opacity="0.45"/>
+<circle cx="816.8" cy="142.0" r="2.2" fill="#1f4d34" opacity="0.6"/>
+<circle cx="858.5" cy="187.5" r="1.6" fill="#93a785" opacity="0.75"/>
+<circle cx="809.8" cy="223.2" r="2.2" fill="#5e7f4e" opacity="0.75"/>
+<circle cx="786.1" cy="333.9" r="1.6" fill="#93a785" opacity="0.45"/>
+<circle cx="853.5" cy="208.5" r="1.9" fill="#1f4d34" opacity="0.75"/>
+<circle cx="750.2" cy="260.0" r="2.2" fill="#c9a96a" opacity="0.9"/>
+<circle cx="845.1" cy="306.7" r="2.2" fill="#c9a96a" opacity="0.75"/>
+<circle cx="832.3" cy="262.6" r="1.6" fill="#c9a96a" opacity="0.9"/>
+<circle cx="778.3" cy="141.0" r="1.6" fill="#c9a96a" opacity="0.6"/>
+<circle cx="775.2" cy="289.4" r="1.9" fill="#c9a96a" opacity="0.9"/>
+<circle cx="842.3" cy="170.7" r="1.9" fill="#5e7f4e" opacity="0.45"/>
+<circle cx="833.6" cy="207.1" r="1.9" fill="#c9a96a" opacity="0.9"/>
+<circle cx="866.7" cy="263.9" r="2.6" fill="#1f4d34" opacity="0.75"/>
+<circle cx="759.8" cy="353.2" r="2.2" fill="#1f4d34" opacity="0.65"/>
+<circle cx="762.7" cy="351.0" r="1.8" fill="#1f4d34" opacity="0.8"/>
+<circle cx="762.5" cy="341.8" r="1.5" fill="#8d5a3b" opacity="0.45"/>
+<circle cx="765.0" cy="425.5" r="2.2" fill="#8d5a3b" opacity="0.65"/>
+<circle cx="774.8" cy="449.5" r="1.8" fill="#c9a96a" opacity="0.45"/>
+<circle cx="766.1" cy="351.7" r="1.5" fill="#c9a96a" opacity="0.8"/>
+<circle cx="755.2" cy="351.1" r="1.8" fill="#1f4d34" opacity="0.45"/>
+<circle cx="774.3" cy="417.5" r="1.8" fill="#c9a96a" opacity="0.65"/>
+<circle cx="770.9" cy="347.3" r="1.8" fill="#c9a96a" opacity="0.45"/>
+<circle cx="765.0" cy="394.7" r="1.8" fill="#8d5a3b" opacity="0.8"/>
+<circle cx="765.1" cy="401.9" r="1.5" fill="#8d5a3b" opacity="0.65"/>
+<circle cx="774.5" cy="370.0" r="2.2" fill="#c9a96a" opacity="0.65"/>
+<circle cx="775.9" cy="430.3" r="1.5" fill="#8d5a3b" opacity="0.45"/>
+<circle cx="763.2" cy="419.3" r="1.8" fill="#1f4d34" opacity="0.65"/>
+<circle cx="753.0" cy="370.9" r="2.2" fill="#c9a96a" opacity="0.65"/>
+<circle cx="759.0" cy="334.2" r="1.5" fill="#8d5a3b" opacity="0.8"/>
+<circle cx="776.3" cy="334.2" r="2.2" fill="#1f4d34" opacity="0.8"/>
+<circle cx="773.3" cy="436.3" r="1.5" fill="#1f4d34" opacity="0.45"/>
+<circle cx="753.0" cy="336.3" r="2.2" fill="#8d5a3b" opacity="0.8"/>
+<circle cx="770.2" cy="445.1" r="2.2" fill="#c9a96a" opacity="0.8"/>
+<circle cx="768.3" cy="410.8" r="1.5" fill="#8d5a3b" opacity="0.45"/>
+<circle cx="760.2" cy="442.7" r="1.5" fill="#c9a96a" opacity="0.65"/>
+<circle cx="758.4" cy="398.1" r="1.5" fill="#1f4d34" opacity="0.65"/>
+<circle cx="776.9" cy="356.2" r="1.8" fill="#1f4d34" opacity="0.45"/>
+<circle cx="764.4" cy="350.5" r="1.5" fill="#8d5a3b" opacity="0.65"/>
+<circle cx="769.9" cy="360.0" r="1.5" fill="#8d5a3b" opacity="0.65"/>
+<circle cx="774.2" cy="404.1" r="1.5" fill="#c9a96a" opacity="0.45"/>
+<circle cx="769.0" cy="440.3" r="1.5" fill="#c9a96a" opacity="0.45"/>
+<circle cx="769.7" cy="413.4" r="1.8" fill="#1f4d34" opacity="0.65"/>
+<circle cx="757.8" cy="423.6" r="2.2" fill="#1f4d34" opacity="0.45"/>
+<circle cx="757.9" cy="446.1" r="1.8" fill="#8d5a3b" opacity="0.45"/>
+<circle cx="764.2" cy="354.5" r="1.8" fill="#8d5a3b" opacity="0.8"/>
+<circle cx="764.9" cy="344.4" r="1.5" fill="#c9a96a" opacity="0.65"/>
+<circle cx="774.8" cy="327.3" r="2.2" fill="#8d5a3b" opacity="0.65"/>
+<circle cx="754.3" cy="323.1" r="2.2" fill="#8d5a3b" opacity="0.65"/>
+<circle cx="754.2" cy="327.8" r="1.8" fill="#c9a96a" opacity="0.8"/>
+<circle cx="774.2" cy="415.3" r="1.5" fill="#8d5a3b" opacity="0.65"/>
+<circle cx="757.6" cy="404.8" r="2.2" fill="#1f4d34" opacity="0.65"/>
+<circle cx="629.6" cy="463.0" r="1.8" fill="#93a785" opacity="0.7"/>
+<circle cx="752.7" cy="459.7" r="1.4" fill="#93a785" opacity="0.5"/>
+<circle cx="725.4" cy="464.7" r="1.4" fill="#c9a96a" opacity="0.7"/>
+<circle cx="727.0" cy="463.9" r="1.8" fill="#c9a96a" opacity="0.5"/>
+<circle cx="831.6" cy="460.2" r="2.0" fill="#93a785" opacity="0.5"/>
+<circle cx="717.0" cy="463.4" r="1.8" fill="#c9a96a" opacity="0.7"/>
+<circle cx="694.4" cy="462.8" r="1.8" fill="#c9a96a" opacity="0.7"/>
+<circle cx="630.5" cy="459.4" r="1.4" fill="#93a785" opacity="0.5"/>
+<circle cx="844.2" cy="464.4" r="1.8" fill="#93a785" opacity="0.7"/>
+<circle cx="720.5" cy="464.7" r="1.4" fill="#93a785" opacity="0.7"/>
+<circle cx="897.3" cy="460.8" r="2.0" fill="#c9a96a" opacity="0.5"/>
+<circle cx="867.8" cy="459.6" r="2.0" fill="#93a785" opacity="0.7"/>
+<circle cx="856.9" cy="464.5" r="1.8" fill="#c9a96a" opacity="0.7"/>
+<circle cx="674.9" cy="463.8" r="2.0" fill="#93a785" opacity="0.5"/>
+<circle cx="802.2" cy="461.0" r="1.8" fill="#93a785" opacity="0.7"/>
+<circle cx="855.1" cy="462.6" r="2.0" fill="#c9a96a" opacity="0.7"/>
+<circle cx="845.9" cy="460.5" r="1.4" fill="#c9a96a" opacity="0.7"/>
+<circle cx="785.8" cy="461.0" r="1.8" fill="#c9a96a" opacity="0.5"/>
+<circle cx="699.5" cy="459.5" r="1.4" fill="#93a785" opacity="0.7"/>
+<circle cx="916.5" cy="464.8" r="1.4" fill="#c9a96a" opacity="0.5"/>
+<circle cx="745.1" cy="462.7" r="2.0" fill="#c9a96a" opacity="0.5"/>
+<circle cx="853.9" cy="460.8" r="1.8" fill="#93a785" opacity="0.7"/>
+<circle cx="696.2" cy="460.6" r="1.8" fill="#c9a96a" opacity="0.5"/>
+<circle cx="693.6" cy="459.9" r="2.0" fill="#c9a96a" opacity="0.7"/>
+<circle cx="639.4" cy="460.5" r="1.4" fill="#c9a96a" opacity="0.5"/>
+<circle cx="816.0" cy="464.9" r="1.4" fill="#c9a96a" opacity="0.7"/>
+<text class="label-sm" x="620" y="492">树冠、树干、地面，都变成点</text>
+</svg>
